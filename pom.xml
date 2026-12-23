@@ -70,6 +70,8 @@ under the License.
     <groovyVersion>4.0.34</groovyVersion>
     <!-- each IT forks its own Maven; override with -Dinvoker.parallelThreads=N -->
     <invoker.parallelThreads>0.75C</invoker.parallelThreads>
+    <!-- trial only: do not let a rerun hide a race between parallel ITs -->
+    <invoker.rerunFailingTestsCount>0</invoker.rerunFailingTestsCount>
   </properties>
 
   <dependencyManagement>
